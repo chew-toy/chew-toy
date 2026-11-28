@@ -1,5 +1,6 @@
-Hello, art and edit comms are open, i offer more services but dont mainly promote and do them, so feel free to ask if i do them! I take tier 4 supporter and nitro only, if youre interested, my user is @swagdere i will likely reply when i am active.
-✦✦ HEY! I offer full render and full body + extra character(40$) for a 20$ steam game!! Dont hesitate to come to me if interested! ✦✦
+<sub>Hello, art and edit comms are open, i offer more services but dont mainly promote and do them, so feel free to ask if i do them! I take tier 4 supporter and nitro only, if youre interested, my user is @swagdere i will likely reply when i am active.</sub>
+
+<sub>✦✦ HEY! I offer full render and full body + extra character(40$) for a 20$ steam game!! Dont hesitate to come to me if interested! ✦✦</sub>
 
 
 <details align="center">
